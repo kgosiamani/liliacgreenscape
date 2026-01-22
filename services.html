@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Services & Packages | Lilac Greenscape</title>
+
+    <!-- Scripts & Styles -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-charcoal dark:text-gray-100">
+
+    <!-- Header -->
+    <header
+        class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-solid border-gray-200 dark:border-gray-800">
+        <div class="max-w-[1200px] mx-auto flex items-center justify-between px-6 py-4">
+            <div class="flex items-center gap-3">
+                <div class="size-8 text-primary">
+                    <span class="material-symbols-outlined text-4xl">eco</span>
+                </div>
+                <h2 class="text-charcoal dark:text-white text-xl font-bold font-serif leading-tight tracking-tight">
+                    Lilac Greenscape</h2>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-charcoal dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors"
+                    href="index.html">Home</a>
+                <a class="text-primary text-sm font-semibold" href="services.html">Services</a>
+                <a class="text-charcoal dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors"
+                    href="portfolio.html">Portfolio</a>
+                <a class="text-charcoal dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors"
+                    href="contact.html">Contact</a>
+            </nav>
+            <a href="contact.html"
+                class="bg-primary text-white text-sm font-bold px-5 py-2.5 rounded-lg hover:bg-primary/90 transition-all shadow-sm">
+                Book a Consultation
+            </a>
+        </div>
+    </header>
+
+    <main class="layout-container flex flex-col">
+        <!-- Hero Section -->
+        <section class="max-w-[1200px] mx-auto w-full px-6 py-10">
+            <div class="relative overflow-hidden rounded-xl bg-charcoal">
+                <div class="flex min-h-[420px] flex-col gap-6 bg-cover bg-center bg-no-repeat items-center justify-center p-8 text-center"
+                    style='background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url("assets/images/hero-services.png");'>
+                    <div class="flex flex-col gap-4 max-w-2xl animate-fade-in">
+                        <h1 class="text-white text-4xl md:text-6xl font-serif font-bold leading-tight">
+                            Services & Packages
+                        </h1>
+                        <p class="text-white/90 text-base md:text-lg font-light leading-relaxed">
+                            Curated Care for Your Sanctuary. From routine maintenance to bespoke garden architecture, we
+                            nurture your outdoor legacy.
+                        </p>
+                    </div>
+                    <div class="flex gap-4">
+                        <button
+                            class="bg-primary text-white text-base font-bold px-8 py-3 rounded-lg hover:bg-primary/90 transition-all">
+                            View Packages
+                        </button>
+                        <button
+                            class="bg-white/10 backdrop-blur-sm border border-white/20 text-white text-base font-bold px-8 py-3 rounded-lg hover:bg-white/20 transition-all">
+                            Our Process
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section Header -->
+        <section class="max-w-[1200px] mx-auto w-full px-6 pt-12 pb-6 text-center reveal">
+            <h2 class="text-charcoal dark:text-white text-3xl md:text-4xl font-serif font-bold mb-4">Maintenance
+                Packages</h2>
+            <div class="h-1 w-20 bg-lilac mx-auto rounded-full mb-4"></div>
+            <p class="text-gray-600 dark:text-gray-400 max-w-xl mx-auto">Expertly managed care programs designed to keep
+                your landscape thriving across every season.</p>
+        </section>
+
+        <!-- Pricing Cards -->
+        <section class="max-w-[1200px] mx-auto w-full px-6 pb-16 reveal">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Bronze Card -->
+                <div
+                    class="group flex flex-col gap-6 rounded-xl border border-solid border-gray-200 dark:border-gray-800 bg-white dark:bg-background-dark p-8 transition-all hover:shadow-xl hover:-translate-y-1">
+                    <div class="flex flex-col gap-2">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-2">potted_plant</span>
+                        <h3 class="text-charcoal dark:text-white text-2xl font-serif font-bold">Bronze</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-primary text-3xl font-black">Essential</span>
+                            <span class="text-gray-500 text-sm font-medium">/ month</span>
+                        </div>
+                        <p class="text-gray-500 text-sm mt-2">Fundamental care for smaller gardens and busy homeowners.
+                        </p>
+                    </div>
+                    <div class="space-y-3 flex-grow">
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Essential lawn care & mowing
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Flower bed weeding
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Basic debris removal
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Monthly health check
+                        </div>
+                    </div>
+                    <button
+                        class="w-full bg-lilac/10 dark:bg-gray-800 text-charcoal dark:text-white py-3 rounded-lg font-bold text-sm hover:bg-lilac hover:text-white transition-colors">
+                        Learn More
+                    </button>
+                </div>
+                <!-- Silver Card -->
+                <div
+                    class="group flex flex-col gap-6 rounded-xl border-2 border-solid border-primary bg-white dark:bg-background-dark p-8 relative shadow-lg transform scale-105 z-10">
+                    <div
+                        class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-widest">
+                        Most Popular
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-2">psychology_alt</span>
+                        <h3 class="text-charcoal dark:text-white text-2xl font-serif font-bold">Silver</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-primary text-3xl font-black">Professional</span>
+                            <span class="text-gray-500 text-sm font-medium">/ month</span>
+                        </div>
+                        <p class="text-gray-500 text-sm mt-2">Comprehensive maintenance for established landscapes.</p>
+                    </div>
+                    <div class="space-y-3 flex-grow">
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300 font-medium">
+                            <span class="material-symbols-outlined text-primary text-xl">add_circle</span>
+                            All Bronze features
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Seasonal tree & shrub pruning
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Specialized organic fertilization
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Annual mulching service
+                        </div>
+                    </div>
+                    <button
+                        class="w-full bg-primary text-white py-3 rounded-lg font-bold text-sm hover:bg-primary/90 transition-all shadow-md">
+                        Get Started
+                    </button>
+                </div>
+                <!-- Gold Card -->
+                <div
+                    class="group flex flex-col gap-6 rounded-xl border border-solid border-gray-200 dark:border-gray-800 bg-white dark:bg-background-dark p-8 transition-all hover:shadow-xl hover:-translate-y-1">
+                    <div class="flex flex-col gap-2">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-2">diamond</span>
+                        <h3 class="text-charcoal dark:text-white text-2xl font-serif font-bold">Gold</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-primary text-3xl font-black">Elite</span>
+                            <span class="text-gray-500 text-sm font-medium">/ month</span>
+                        </div>
+                        <p class="text-gray-500 text-sm mt-2">White-glove estate management for total peace of mind.</p>
+                    </div>
+                    <div class="space-y-3 flex-grow">
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300 font-medium">
+                            <span class="material-symbols-outlined text-primary text-xl">add_circle</span>
+                            All Silver features
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Full estate grounds management
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+                            <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Seasonal floral & planter rotations
+                        </div>
+                    </div>
+                    <button
+                        class="w-full bg-lilac/10 dark:bg-gray-800 text-charcoal dark:text-white py-3 rounded-lg font-bold text-sm hover:bg-lilac hover:text-white transition-colors">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bespoke Services Section -->
+        <section class="bg-white dark:bg-background-dark/50 py-20 border-y border-gray-100 dark:border-gray-800 reveal">
+            <div class="max-w-[1200px] mx-auto px-6">
+                <h2 class="text-charcoal dark:text-white text-3xl md:text-4xl font-serif font-bold text-center mb-12">
+                    Bespoke Design & Specialty Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div class="flex flex-col gap-6">
+                        <div class="w-full aspect-video bg-cover rounded-xl shadow-lg"
+                            style='background-image: url("https://images.unsplash.com/photo-1458243311310-04558ff3309a?q=80&w=2070&auto=format&fit=crop");'>
+                        </div>
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">architecture</span>
+                                <h3 class="text-charcoal dark:text-white text-2xl font-serif font-bold">Custom Garden
+                                    Design</h3>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                Transform your vision into a living masterpiece. Our team utilizes advanced 3D modeling
+                                and deep botanical expertise to create sustainable, aesthetically stunning flora
+                                selections.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-6">
+                        <div class="w-full aspect-video bg-cover rounded-xl shadow-lg"
+                            style='background-image: url("https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2070&auto=format&fit=crop");'>
+                        </div>
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">sprinkler</span>
+                                <h3 class="text-charcoal dark:text-white text-2xl font-serif font-bold">Specialty
+                                    Installations</h3>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                Elevate the atmosphere of your estate with high-end water features, atmospheric
+                                smart-lighting, and intricate hardscaping.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="max-w-[1200px] mx-auto w-full px-6 py-20 reveal">
+            <div
+                class="bg-primary text-white rounded-xl p-10 text-center flex flex-col items-center gap-6 shadow-2xl overflow-hidden relative">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
+                <h2 class="text-3xl font-serif font-bold relative z-10">Ready to start your garden transformation?</h2>
+                <p class="text-white/80 max-w-lg relative z-10">Schedule a consultation today and let our experts design
+                    a customized maintenance or design plan for your home.</p>
+                <a href="contact.html"
+                    class="bg-white text-primary text-lg font-bold px-10 py-4 rounded-lg hover:bg-gray-100 transition-all shadow-xl relative z-10">
+                    Book a Free Consultation
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-gray-800 py-12">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col items-center gap-10">
+            <div class="flex items-center gap-3">
+                <div class="size-6 text-primary">
+                    <span class="material-symbols-outlined text-2xl">eco</span>
+                </div>
+                <h2 class="text-charcoal dark:text-white text-lg font-bold font-serif leading-tight">Lilac Greenscape
+                </h2>
+            </div>
+            <div
+                class="flex flex-wrap justify-center gap-8 text-sm text-gray-500 font-medium uppercase tracking-widest">
+                <a class="hover:text-primary transition-colors" href="index.html">Home</a>
+                <a class="hover:text-primary transition-colors" href="services.html">Services</a>
+                <a class="hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+                <a class="hover:text-primary transition-colors" href="contact.html">Contact</a>
+            </div>
+
+            <!-- Sunface Studios Branding -->
+            <div class="flex flex-col items-center gap-4 border-t border-gray-100 dark:border-gray-800 pt-8 w-full">
+                <img src="assets/branding/logo.png" alt="Sunface Studios"
+                    class="h-12 w-auto filter grayscale opacity-70 hover:opacity-100 transition-all">
+                <p class="text-gray-400 text-sm text-center">
+                    developed and designed by Kgosi Amani at Sunface Studios
+                </p>
+                <p class="text-gray-400 text-xs text-center">
+                    © 2024 Lilac Greenscape. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

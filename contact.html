@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact & Consultation | Lilac Greenscape</title>
+
+    <!-- Scripts & Styles -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#121614] dark:text-gray-100">
+
+    <div class="relative flex w-full flex-col">
+        <!-- Header -->
+        <header
+            class="flex items-center justify-between border-b border-gray-100 dark:border-gray-800 px-6 md:px-20 py-4 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md sticky top-0 z-50">
+            <div class="flex items-center gap-3 text-primary">
+                <div class="size-8">
+                    <span class="material-symbols-outlined text-4xl">contact_page</span>
+                </div>
+                <h2 class="text-xl font-serif font-bold tracking-tight">Lilac Greenscape</h2>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="services.html">Services</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors text-primary"
+                    href="contact.html">Contact</a>
+            </nav>
+            <a href="contact.html"
+                class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold shadow-md">
+                Consult Now
+            </a>
+        </header>
+
+        <main class="flex flex-col flex-1">
+            <!-- Hero Section -->
+            <section class="relative py-20 bg-primary/5 dark:bg-primary/10 overflow-hidden">
+                <div class="absolute -top-24 -right-24 w-96 h-96 bg-lilac/10 rounded-full blur-3xl"></div>
+                <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                    <div class="animate-fade-in">
+                        <span class="text-primary font-black uppercase tracking-[0.3em] text-xs mb-4 block">Get in
+                            Touch</span>
+                        <h1 class="text-5xl md:text-7xl font-serif font-black leading-tight mb-6">Begin Your Garden
+                            Journey</h1>
+                        <p class="text-gray-500 text-lg leading-relaxed max-w-md">Whether you're looking for a complete
+                            redesign or expert maintenance, our team is ready to bring your vision to life.</p>
+                    </div>
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-square reveal">
+                        <img src="assets/images/hero-contact.png" alt="Office and Garden"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Form Section -->
+            <section class="py-24 px-6 md:px-20 max-w-[1200px] mx-auto reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+                    <!-- Contact Info -->
+                    <div class="lg:col-span-1 space-y-12">
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold mb-6 italic">Visit the Studio</h3>
+                            <p class="text-gray-500 leading-relaxed italic">The Conservatory, 42 Heritage
+                                Drive<br>Constantia, Cape Town, 7806</p>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold mb-6 italic">Direct Contact</h3>
+                            <div class="space-y-4">
+                                <a href="mailto:hello@lilacgreenscape.co.za"
+                                    class="flex items-center gap-4 text-gray-500 hover:text-primary transition-colors italic">
+                                    <span class="material-symbols-outlined text-lg">mail</span>
+                                    hello@lilacgreenscape.co.za
+                                </a>
+                                <a href="tel:+27215550123"
+                                    class="flex items-center gap-4 text-gray-500 hover:text-primary transition-colors italic">
+                                    <span class="material-symbols-outlined text-lg">phone</span>
+                                    +27 21 555 0123
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form -->
+                    <div
+                        class="lg:col-span-2 bg-white dark:bg-gray-800 p-10 md:p-16 rounded-[40px] shadow-2xl shadow-primary/5">
+                        <form class="space-y-8">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <div class="space-y-2">
+                                    <label class="text-xs font-bold uppercase tracking-widest text-gray-400 ml-1">Your
+                                        Name</label>
+                                    <input type="text"
+                                        class="w-full bg-transparent border-b-2 border-gray-100 dark:border-gray-700 py-4 focus:border-primary outline-none transition-colors"
+                                        placeholder="Lila Mashaba">
+                                </div>
+                                <div class="space-y-2">
+                                    <label class="text-xs font-bold uppercase tracking-widest text-gray-400 ml-1">Email
+                                        Address</label>
+                                    <input type="email"
+                                        class="w-full bg-transparent border-b-2 border-gray-100 dark:border-gray-700 py-4 focus:border-primary outline-none transition-colors"
+                                        placeholder="lila@estate.com">
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-gray-400 ml-1">Service
+                                    Required</label>
+                                <select
+                                    class="w-full bg-transparent border-b-2 border-gray-100 dark:border-gray-700 py-4 focus:border-primary outline-none transition-colors appearance-none">
+                                    <option>Landscape Design</option>
+                                    <option>Elite Maintenance</option>
+                                    <option>Specialty Installation</option>
+                                    <option>Consultation Only</option>
+                                </select>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-gray-400 ml-1">Your
+                                    Vision</label>
+                                <textarea rows="4"
+                                    class="w-full bg-transparent border-b-2 border-gray-100 dark:border-gray-700 py-4 focus:border-primary outline-none transition-colors resize-none"
+                                    placeholder="Tell us about your space."></textarea>
+                            </div>
+                            <button
+                                class="w-full bg-primary text-white font-bold py-6 rounded-2xl hover:bg-primary/90 transition-all shadow-xl shadow-primary/20 tracking-widest uppercase">
+                                Request Consultation
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer
+            class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-gray-800 px-6 md:px-20 py-16">
+            <div class="max-w-[1200px] mx-auto flex flex-col items-center gap-12 text-center">
+                <div class="flex flex-col items-center gap-4">
+                    <span class="material-symbols-outlined text-primary text-5xl">eco</span>
+                    <h2 class="text-2xl font-serif font-bold tracking-widest text-primary italic uppercase">Lilac
+                        Greenscape</h2>
+                </div>
+
+                <!-- Sunface Studios Branding -->
+                <div
+                    class="flex flex-col items-center gap-4 border-t border-gray-100 dark:border-gray-800 pt-10 w-full">
+                    <img src="assets/branding/logo.png" alt="Sunface Studios"
+                        class="h-12 w-auto filter grayscale opacity-70 hover:opacity-100 transition-all">
+                    <p class="text-gray-400 text-sm max-w-md mx-auto italic">
+                        developed and designed by Kgosi Amani at Sunface Studios
+                    </p>
+                    <p class="text-gray-400 text-xs mt-6 tracking-widest">© 2024 LILAC GREENSCAPE. ALL RIGHTS RESERVED.
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>
